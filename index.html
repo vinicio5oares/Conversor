@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#170e0a">
+    <meta
+      name="description"
+      content="Converta livros PDF e EPUB em áudio na sua biblioteca local."
+    >
+    <title>Biblioteca Encantada · Conversor</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <aside class="sidebar" aria-label="Navegação principal">
+      <a class="brand" href="#inicio" aria-label="Biblioteca Encantada — início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 3.5 27 9.8v12.4L16 28.5 5 22.2V9.8L16 3.5Z" />
+            <path d="M11 10.5c2.4-.8 4-.1 5 1.2v11c-1-1.3-2.6-2-5-1.2v-11Zm10 0c-2.4-.8-4-.1-5 1.2v11c1-1.3 2.6-2 5-1.2v-11Z" />
+            <path d="M16 11.7v11" />
+          </svg>
+        </span>
+        <span class="brand-name">Biblioteca <em>Encantada</em></span>
+      </a>
+
+      <nav class="side-nav">
+        <a class="nav-link is-active" href="#inicio" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 10 8.5-7 8.5 7v10.5h-6v-7h-5v7h-6V10Z" /></svg>
+          <span>Início</span>
+        </a>
+        <a class="nav-link" href="#catalogo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h6.5a2 2 0 0 1 2 2v13H6a2 2 0 0 0-2 1V4.5Zm16 0h-6.5a2 2 0 0 0-2 2v13H18a2 2 0 0 1 2 1V4.5Z" /></svg>
+          <span>Catálogo</span>
+        </a>
+        <a class="nav-link" href="#importar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M4 14v5.5h16V14" /></svg>
+          <span>Importar</span>
+        </a>
+        <a class="nav-link" href="#sobre">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.2a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4Z" /><path d="m19.4 13.7 1.1.9-1.8 3.1-1.4-.5a8.3 8.3 0 0 1-1.5.9l-.2 1.5h-3.6l-.3-1.5a8.3 8.3 0 0 1-1.5-.9l-1.4.5L7 14.6l1.1-.9a7 7 0 0 1 0-1.8L7 11l1.8-3.1 1.4.5a8.3 8.3 0 0 1 1.5-.9l.3-1.5h3.6l.2 1.5a8.3 8.3 0 0 1 1.5.9l1.4-.5 1.8 3.1-1.1.9a7 7 0 0 1 0 1.8Z" /></svg>
+          <span>Configurações</span>
+        </a>
+        <a class="nav-link" href="#reproducao">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-3a8 8 0 0 1 16 0v3M4 14h3v6H6a2 2 0 0 1-2-2v-4Zm16 0h-3v6h1a2 2 0 0 0 2-2v-4Z" /></svg>
+          <span>Reprodução</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-note">
+        <span class="note-ornament" aria-hidden="true">✦</span>
+        <p>“Toda leitura abre uma porta.”</p>
+        <span>Um convite à imaginação</span>
+      </div>
+    </aside>
+
+    <main id="inicio" class="main-content">
+      <div class="page-wrap">
+        <header class="welcome-panel">
+          <div class="welcome-copy">
+            <p class="eyebrow">BOAS-VINDAS À SUA BIBLIOTECA</p>
+            <h1>Cada livro guarda uma<br>voz <em>esperando para<br>despertar.</em></h1>
+            <p class="welcome-description">
+              Transforme seus livros PDF e EPUB em áudio, acompanhe cada etapa e continue
+              ouvindo suas histórias nesta biblioteca local.
+            </p>
+            <div class="welcome-actions">
+              <a class="button button-gold" href="#importar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 14v5h14v-5" /></svg>
+                Importar documento
+              </a>
+              <a class="button button-outline" href="#catalogo">Explorar documentos</a>
+            </div>
+          </div>
+          <div class="astrolabe" aria-hidden="true">
+            <svg viewBox="0 0 180 180" fill="none">
+              <circle cx="90" cy="90" r="77" />
+              <circle cx="90" cy="90" r="57" />
+              <path d="m48 41 25 15 24-19 31 16 20 34-18 31-35 16-33-18-22-29 8-46Z" />
+              <path d="m48 41 47 77 53-31M73 56l22 62m2-81-2 81m33-65-33 65" />
+              <circle cx="48" cy="41" r="2" /><circle cx="73" cy="56" r="2" />
+              <circle cx="97" cy="37" r="2" /><circle cx="128" cy="53" r="2" />
+              <circle cx="148" cy="87" r="2" /><circle cx="130" cy="118" r="2" />
+              <circle cx="95" cy="134" r="2" /><circle cx="62" cy="116" r="2" />
+              <circle cx="40" cy="87" r="2" /><circle cx="95" cy="118" r="2.5" />
+            </svg>
+          </div>
+          <span class="panel-corner panel-corner-top" aria-hidden="true"></span>
+          <span class="panel-corner panel-corner-bottom" aria-hidden="true"></span>
+        </header>
+
+        <section id="reproducao" class="content-section listening-section" aria-labelledby="listening-title">
+          <div class="section-heading">
+            <h2 id="listening-title">Reprodução</h2>
+            <span class="section-rule"></span>
+          </div>
+          <div id="player-empty" class="listening-card empty-listening">
+            <span class="empty-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M6 13v6h5l7 5V8l-7 5H6Z" /><path d="M22 12a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" /></svg>
+            </span>
+            <div>
+              <p class="card-kicker">ESPAÇO DE LEITURA</p>
+              <h3>Nenhum audiolivro pronto</h3>
+              <p>Converta um PDF ou EPUB para ouvir as partes em sequência.</p>
+            </div>
+            <a class="round-arrow" href="#importar" aria-label="Importar um livro para converter">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+            </a>
+          </div>
+          <div id="player-content" class="player-content" hidden>
+            <div class="player-heading">
+              <div>
+                <p class="card-kicker">AUDIOLIVRO LOCAL</p>
+                <h3 id="player-title">Livro</h3>
+                <p id="player-part-label" class="player-part-label"></p>
+              </div>
+              <a id="download-audio" class="button button-outline button-small" href="#">Baixar partes (ZIP)</a>
+            </div>
+            <audio id="audio-player" controls preload="metadata"></audio>
+            <div class="player-controls">
+              <button id="previous-part" class="button button-outline button-small" type="button">Parte anterior</button>
+              <button id="next-part" class="button button-outline button-small" type="button">Próxima parte</button>
+            </div>
+            <ol id="audio-playlist" class="audio-playlist" aria-label="Partes do audiolivro"></ol>
+          </div>
+        </section>
+
+        <section id="catalogo" class="content-section catalog-section" aria-labelledby="catalog-title">
+          <div class="section-heading section-heading-between">
+            <div>
+              <h2 id="catalog-title">Adicionados recentemente</h2>
+              <p class="section-subtitle">Conversões desta sessão</p>
+            </div>
+            <a class="text-link" href="#importar">Converter outro livro <span aria-hidden="true">↗</span></a>
+          </div>
+          <div id="document-list" class="document-list" aria-live="polite">
+            <div class="empty-catalog">
+              <span class="empty-book" aria-hidden="true">
+                <svg viewBox="0 0 40 48" fill="none"><path d="M5 3.5h26a4 4 0 0 1 4 4v36H9a4 4 0 0 1-4-4v-36Z" /><path d="M5 7.5a4 4 0 0 1 4-4m0 40V7.5m7 8 7 4 7-4m-7 4v12m-7 8h14" /></svg>
+              </span>
+              <div>
+                <h3>Sua estante começa aqui</h3>
+                <p>Adicione um livro PDF ou EPUB para iniciar uma conversão real.</p>
+              </div>
+              <a class="button button-outline button-small" href="#importar">Escolher livro</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="importar" class="content-section import-section" aria-labelledby="import-title">
+          <div class="section-heading">
+            <h2 id="import-title">Converter um livro</h2>
+            <span class="section-rule"></span>
+          </div>
+          <div class="import-panel">
+            <input id="pdf-picker" class="visually-hidden" type="file" aria-label="Selecionar livro PDF" accept=".pdf,application/pdf">
+            <input id="epub-picker" class="visually-hidden" type="file" aria-label="Selecionar livro EPUB" accept=".epub,application/epub+zip">
+            <span class="upload-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M16 21V5m0 0-6 6m6-6 6 6M6 20v7h20v-7" /></svg>
+            </span>
+            <div class="import-copy">
+              <h3>Escolha o formato do livro</h3>
+              <p>O arquivo é enviado apenas ao servidor local para extração de texto e geração de áudio WAV em partes.</p>
+            </div>
+            <div class="conversion-buttons">
+              <button id="convert-pdf" class="button button-gold" type="button">Converter PDF em áudio</button>
+              <button id="convert-epub" class="button button-outline" type="button">Converter EPUB em áudio</button>
+            </div>
+          </div>
+          <div id="upload-progress" class="upload-progress" hidden aria-live="polite">
+            <div class="progress-label">
+              <span id="upload-status">Preparando envio</span>
+              <span id="upload-percent">0%</span>
+            </div>
+            <progress id="upload-bar" max="100" value="0" aria-label="Progresso de envio e conversão"></progress>
+          </div>
+          <p class="integration-note">
+            <span aria-hidden="true">✦</span>
+            Livros com muitas páginas são processados em partes. A duração e o espaço necessário
+            dependem do tamanho do livro e da voz do sistema.
+          </p>
+        </section>
+
+        <section id="sobre" class="content-section stats-section" aria-labelledby="about-title">
+          <div class="section-heading">
+            <h2 id="about-title">Como funciona</h2>
+            <span class="section-rule"></span>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card">
+              <span class="stat-symbol" aria-hidden="true">⌘</span>
+              <div><h3>Processamento local</h3><p>Os arquivos são enviados somente ao servidor nesta máquina.</p></div>
+            </article>
+            <article class="stat-card">
+              <span class="stat-symbol" aria-hidden="true">✧</span>
+              <div><h3>PDF e EPUB</h3><p>Extração por página ou seção com atualização de progresso.</p></div>
+            </article>
+            <article class="stat-card">
+              <span class="stat-symbol" aria-hidden="true">♫</span>
+              <div><h3>Áudio em partes</h3><p>WAVs sequenciais para reprodução e download em ZIP.</p></div>
+            </article>
+          </div>
+        </section>
+
+        <footer class="page-footer">
+          <span>CONVERSOR</span><span class="footer-star" aria-hidden="true">✦</span>
+          <span>UMA BIBLIOTECA PARA NOVAS JORNADAS</span>
+        </footer>
+      </div>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
